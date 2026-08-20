@@ -1,12 +1,6 @@
 ### Hello, world! From Hyeonsik.🖐️🖐️
 ### I’m a UE5/C++ gameplay developer👨‍💻 continually learning the latest tech trends✨.
-### I dream💭 of creating games🎮 loved by many👨‍👩‍👧‍👦.
-### Below⬇️ is an original game I poured my heart💞 into.
-[![Watch the demo](https://img.youtube.com/vi/RJqserDEA_s/maxresdefault.jpg)](https://youtu.be/RJqserDEA_s?si=mprzEOpMG0fG5Pra)
 
-👆👆Click!
-
----
 ---
 # 📌 Background
 
