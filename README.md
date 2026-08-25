@@ -28,7 +28,9 @@
 ---
 # 📌 Main Projects
 - [Pandora Battle (UE5)](https://github.com/wighs33/LabProject)
+  [![Watch the demo](https://img.youtube.com/vi/a7M6P5y7-yY/maxresdefault.jpg)](https://youtu.be/a7M6P5y7-yY?si=FNckOuguZ7-hKoDj)
 - [Pandoras (UE5)](https://github.com/wighs33/Pandoras)
+  [![Watch the demo](https://img.youtube.com/vi/RJqserDEA_s/maxresdefault.jpg)](https://youtu.be/RJqserDEA_s?si=mprzEOpMG0fG5Pra)
 - [WINTER (UE4)](https://github.com/wighs33/Graduation_Work)
 - [Harmagedon (UE5)](https://github.com/wighs33/Harmagedon)
 - [두더지 잡기 (Unity)](https://github.com/wighs33/Whac_A_Mole)
