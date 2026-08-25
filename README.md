@@ -1,4 +1,4 @@
-### Hello, world! From Hyeonsik.🖐️🖐️
+### Hello, world! From Hyeonsik.🤗
 ### I’m a UE5/C++ gameplay developer👨‍💻 continually learning the latest tech trends✨.
 
 ---
@@ -27,6 +27,7 @@
 
 ---
 # 📌 Main Projects
+- [Pandora Battle (UE5)](https://github.com/wighs33/LabProject)
 - [Pandoras (UE5)](https://github.com/wighs33/Pandoras)
 - [WINTER (UE4)](https://github.com/wighs33/Graduation_Work)
 - [Harmagedon (UE5)](https://github.com/wighs33/Harmagedon)
