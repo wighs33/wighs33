@@ -26,13 +26,6 @@
 <img src="https://img.shields.io/badge/TortoiseSVN-4479A1.svg?style=plastic&logo=TortoiseSVN&logoColor=white"/>
 
 ---
-# 📌 Stats
-
-[![wighs33's GitHub stats](https://github-readme-stats.vercel.app/api?username=wighs33&show_icons=true&theme=radical)](https://github.com/wighs33/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wighs33&layout=compact)](https://github.com/wighs33/github-readme-stats)
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=wighs33)](https://solved.ac/wighs33/)
-
----
 # 📌 Main Projects
 - [Pandoras (UE5)](https://github.com/wighs33/Pandoras)
 - [WINTER (UE4)](https://github.com/wighs33/Graduation_Work)
